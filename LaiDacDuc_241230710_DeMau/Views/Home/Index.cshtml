@@ -1,0 +1,12 @@
+﻿@model IEnumerable<LaiDacDuc_241230710_DeMau.Models.TaiSan>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="section-head">
+    <h2 id="tieude">LẠI ĐẮC ĐỨC</h2>
+    <a asp-action="Create">+ Thêm mới</a>
+    </div>
+<div id="danhsach">
+    <partial name="_DanhSachTaiSan" model="Model" />
+</div>

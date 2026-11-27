@@ -1,0 +1,14 @@
+﻿@model IEnumerable<LaiDacDuc_241230710_DeMau.Models.TaiSan>
+
+<div class="grid">
+    @foreach (var t in Model)
+    {
+        <div class="asset-card">
+            <a href="#"><img src="~/images/@t.Anh" alt="@t.TenTs" /></a>
+            <h2>@t.TenTs</h2>
+            <div class="asset-foot">
+                <p>Nguyên giá: @t.NguyenGia</p>
+            </div>
+        </div>
+    }
+</div>
